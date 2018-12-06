@@ -9,9 +9,8 @@ column name     | data type | details
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
 
-.index on username,unique:true
-
-.index on session_token,unique:true
+* index on username,unique:true
+* index on session_token,unique:true
 
 ## `products`
 column name     | data type | details
@@ -25,11 +24,9 @@ column name     | data type | details
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
 
-.index on [title,seller_id], unique:true
-
-.index on seller_id
-
-.seller_id references users
+* index on [title,seller_id], unique:true
+* index on seller_id
+* seller_id references users
 
 ## `Reviews`
 column name     | data type | details
@@ -42,12 +39,9 @@ rating|intger|not null
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
 
-.index on [user_id,product_id],unique:true
-
-
-.product_id references products
-
-.author_id references users
+* index on [user_id,product_id],unique:true
+* product_id references products
+* author_id references users
 
 
 ## `Cart`
@@ -60,8 +54,6 @@ column name     | data type | details
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
 
-.index on [user_id, product_id], unique: true
-
-.product_id references products
-
-.user_id references users
+* index on [user_id, product_id], unique: true
+* product_id references products
+* user_id references users
