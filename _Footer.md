@@ -1,2 +1,2 @@
-+ [Schema](schema)
-+ [State](state)
++ [DataBase Schema](schema)
++ [Sample State](state)
