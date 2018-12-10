@@ -28,7 +28,7 @@ column name     | data type | details
 * index on `seller_id`
 * `seller_id` references `users`
 
-## `Reviews`
+## `reviews`
 column name     | data type | details
 ----------------|-----------|-----------------------
 id|integr|not null,primary key
@@ -44,7 +44,7 @@ rating|intger|not null
 * `author_id` references `users`
 
 
-## `Cart`
+## `cart`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`|intger|not null,primary key
