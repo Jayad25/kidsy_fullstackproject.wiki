@@ -13,9 +13,8 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `SessionForm`
 * `/products`
-
-  *`ProductsIndex`
-    * `ProductIndexItem`
+   * `ProductsIndex`
+     * `ProductIndexItem`
 * `/products/new`
   * `/ProductForm`
 * `/products/:productId`
@@ -29,11 +28,11 @@ The following routes, defined in App, will render components between NavBar and 
 * `/products/:productId/reviews`
   * `ReviewIndex`
 * `/carts/new`
-  *`/CartForm`
+  * `/CartForm`
 * `/carts/:id/edit`
-   *`CartForm`
+  * `CartForm`
 * `/carts`
-  *`/CartsIndex`
-    *`CartsIndexItem`
+  * `/CartsIndex`
+    * `CartsIndexItem`
 
 
