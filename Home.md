@@ -4,8 +4,8 @@ Welcome to the Etsy_clone wiki!
 
 
 * [Backend Routes](https://github.com/Jayad25/Etsy_fullstackproject/wiki/Backend-Routes)
+* [Frontend Routes and Components](https://github.com/Jayad25/Etsy_fullstackproject/wiki/Frontend-Routes)
 * [Database Schema](https://github.com/Jayad25/Etsy_fullstackproject/wiki/Database-Schema)
-* [Frontend Routes](https://github.com/Jayad25/Etsy_fullstackproject/wiki/Frontend-Routes)
 * [MVP List](https://github.com/Jayad25/Etsy_fullstackproject/wiki/MVP-List)
 * [Sample State](https://github.com/Jayad25/Etsy_fullstackproject/wiki/Sample-State)
 
