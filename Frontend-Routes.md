@@ -28,3 +28,12 @@ The following routes, defined in App, will render components between NavBar and 
   * `ReviewForm`
 * `/products/:productId/reviews`
   * `ReviewIndex`
+* `/carts/new`
+  *`/CartForm`
+* `/carts/:id/edit`
+   *`CartForm`
+* `/carts`
+  *`/CartsIndex`
+    *`CartsIndexItem`
+
+
