@@ -62,7 +62,7 @@
     }
   }
 
-  }
+  },
   ui: {
     loading: true/false
   },
