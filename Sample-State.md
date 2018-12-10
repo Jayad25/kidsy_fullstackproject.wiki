@@ -16,16 +16,16 @@
   products: {
     1: {
       id: 1,
-      title: "side_table",
-      details: `Sidetable with a shelf and a door, measurement 31.5" H x 17.32" W x15.75" D`,
+      title: "Flower Girl Dresses",
+      details: "Gorgeous ivory special occasion dress is perfect for flower girls and other formal events! A gorgeous and soft antiqued ivory colored lace is layered on top of a slip for an elegant look",
       seller_id: 1,
       price: $100,
-      image: "side_table.jpg"
+      image: "flower_girl.jpg"
     }
     2: {
       id: 2,
-      title: "coffe_table",
-      details: `Clay Alder Home Toston 36-inch Coffee Table with X-Base`,
+      title: "Handmade cloth rag doll, pink teal fabric blonde doll, personalized doll, heirloom gift for girl, nursery decor, doll Mia",
+      details: "This awesome heirloom doll is perfect for any kind of celebration, she is the life of the party! Her colors combination is sure to brighten a little girl's eyes!",
       seller_id: 2,
       price: $120,
       image: "coffe_table.jpg"
@@ -36,14 +36,14 @@
       id: 1,
       author_id: 2,
       product_id: 1,
-      review: "It’s not necessarily a high quality item but for the price, it’s definitely worth it",
+      review: "Beautiful dress. Shipped and received fast! Thank you!",
       rating:  4
     }
     2: {
       id: 2,
       author_id: 1,
       product_id: 2,
-      review: `Looks nice but material is not sturdy. The metal is hollow and flimsy.`
+      review: "The colors are exactly what i was looking for and appears to be well made."
       rating: 1
     }
   }
