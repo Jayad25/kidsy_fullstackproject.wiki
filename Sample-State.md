@@ -44,7 +44,7 @@
       author_id: 1,
       product_id: 2,
       review: "The colors are exactly what i was looking for and appears to be well made."
-      rating: 1
+      rating: 5
     }
   }
   cart: {
