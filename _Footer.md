@@ -1,1 +1,1 @@
-[Database Schema](https://github.com/Jayad25/Etsy_fullstackproject/wiki/Database-Schema)[]
+[Database Schema](https://github.com/Jayad25/Etsy_fullstackproject/wiki/Database-Schema)
