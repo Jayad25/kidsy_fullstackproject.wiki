@@ -13,10 +13,11 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `SessionForm`
 * `/products`
+
   *`ProductsIndex`
     * `ProductIndexItem`
 * `/products/new`
-  * '/ProductForm'
+  * `/ProductForm`
 * `/products/:productId`
   * `/ProductShow`
 * `/products/:productId/edit`
