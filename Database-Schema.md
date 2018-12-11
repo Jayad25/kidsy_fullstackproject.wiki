@@ -32,7 +32,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 id|integer|not null,primary key
-author_id|intger|not null, indexed,foreign key
+author_id|integer|not null, indexed,foreign key
 product_id|integer|not null, indexed, foreign key
 review|text|
 rating|integer|not null
