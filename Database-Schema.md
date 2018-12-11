@@ -16,10 +16,10 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`seller_id`|integr|not null,indexed, foreign key
+`seller_id`|integer|not null,indexed, foreign key
 `title  `      | string    | not null, indexed
-`description ` | string    | not null
-`price`   | string    | not null,
+`description ` | text    | not null
+`price`   | float    | not null,
 `img_url` | string|not null
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
@@ -31,11 +31,11 @@ column name     | data type | details
 ## `reviews`
 column name     | data type | details
 ----------------|-----------|-----------------------
-id|integr|not null,primary key
+id|integer|not null,primary key
 author_id|intger|not null, indexed,foreign key
 product_id|integer|not null, indexed, foreign key
 review|text|
-rating|intger|not null
+rating|integer|not null
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
 
