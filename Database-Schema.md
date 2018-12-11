@@ -47,9 +47,9 @@ rating|integer|not null
 ## `cart`
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id`|intger|not null,primary key
+`id`|integer|not null,primary key
 `user_id`|integer|not null, foreign key
-`product_id`|intger|not null, foreign key
+`product_id`|integer|not null, foreign key
 `quantity`|integer|not null
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
