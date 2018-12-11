@@ -19,7 +19,7 @@ column name     | data type | details
 `seller_id`|integer|not null,indexed, foreign key
 `title  `      | string    | not null, indexed
 `description ` | text    | not null
-`price`   | float    | not null,
+`price`   | float    | not null
 `img_url` | string|not null
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
