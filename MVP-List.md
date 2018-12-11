@@ -18,6 +18,6 @@ Kidsy is a clone of Etsy that centers around Kids Products. Users are able to bu
 * Need to show average rating for product on product show page
 * Users have a public profile of their own chirps
 ## 6. Search  (12/20/2018, 1 day)
-* Users can search for product
+* Users can search for products
 ## 7. Production README (12/21/2018, 0.5 days)
  * Production README for the project
