@@ -17,18 +17,18 @@
     1: {
       id: 1,
       title: "Flower Girl Dresses",
-      details: "Gorgeous ivory special occasion dress is perfect for flower girls and other formal events! A gorgeous and soft antiqued ivory colored lace is layered on top of a slip for an elegant look",
+      description: "Gorgeous ivory special occasion dress is perfect for flower girls and other formal events! A gorgeous and soft antiqued ivory colored lace is layered on top of a slip for an elegant look",
       seller_id: 1,
-      price: $100,
-      image: "flower_girl.jpg"
+      price: 10.00,
+      img_url: "flower_girl.jpg"
     }
     2: {
       id: 2,
       title: "Handmade cloth rag doll, pink teal fabric blonde doll, personalized doll, heirloom gift for girl, nursery decor, doll Mia",
-      details: "This awesome heirloom doll is perfect for any kind of celebration, she is the life of the party! Her colors combination is sure to brighten a little girl's eyes!",
+      description: "This awesome heirloom doll is perfect for any kind of celebration, she is the life of the party! Her colors combination is sure to brighten a little girl's eyes!",
       seller_id: 2,
-      price: $120,
-      image: "coffe_table.jpg"
+      price: 23.34,
+      img_url: "doll.jpg"
     }
   }
   reviews: {
