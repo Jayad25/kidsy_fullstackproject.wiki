@@ -31,11 +31,11 @@ column name     | data type | details
 ## `reviews`
 column name     | data type | details
 ----------------|-----------|-----------------------
-id|integer|not null,primary key
-author_id|integer|not null, indexed,foreign key
-product_id|integer|not null, indexed, foreign key
-review|text|
-rating|integer|not null
+`id`|integer|not null,primary key
+`author_id`|integer|not null, indexed,foreign key
+`product_id`|integer|not null, indexed, foreign key
+`review`|text|
+`rating`|integer|not null
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
 
