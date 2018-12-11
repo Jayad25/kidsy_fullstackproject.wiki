@@ -10,7 +10,7 @@
     2: {
       id: 2,
       userName: 'sam',
-      emial: 'sam@gmail.com'
+      email: 'sam@gmail.com'
     }
   },
   products: {
