@@ -6,13 +6,13 @@
       id: 1,
       username: 'John',
       email: 'john@gmail.com'
-    }
+    },
     2: {
       id: 2,
       username: 'sam',
       emial: 'sam@gmail.com'
     }
-  }
+  },
   products: {
     1: {
       id: 1,
@@ -21,7 +21,7 @@
       seller_id: 1,
       price: 10.00,
       img_url: "flower_girl.jpg"
-    }
+    },
     2: {
       id: 2,
       title: "Handmade cloth rag doll, pink teal fabric blonde doll, personalized doll, heirloom gift for girl, nursery decor, doll Mia",
@@ -30,7 +30,7 @@
       price: 23.34,
       img_url: "doll.jpg"
     }
-  }
+  },
   reviews: {
     1: {
       id: 1,
@@ -38,7 +38,7 @@
       product_id: 1,
       review: "Beautiful dress. Shipped and received fast! Thank you!",
       rating:  4
-    }
+    },
     2: {
       id: 2,
       author_id: 1,
@@ -46,14 +46,14 @@
       review: "The colors are exactly what i was looking for and appears to be well made."
       rating: 5
     }
-  }
+  },
   cart: {
     1: {
       id: 1,
       user_id: 2,
       product_id: 1,
       quantity: 1
-    }
+    },
     2: {
       id: 2,
       user_id: 1,
