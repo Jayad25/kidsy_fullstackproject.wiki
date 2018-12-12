@@ -14,6 +14,7 @@ Kidsy is a clone of Etsy that centers around Kids Products. Users are able to bu
    * Logged in users can create products
     * Users can view a list of all products
     * Logged in users can edit their products
+    * Logged in user can delete their own products
 ## 4. Shopping cart (12/17/2018, 1 day)
 * Adequate styling
 * Smooth, bug-free navigation
@@ -27,7 +28,6 @@ Kidsy is a clone of Etsy that centers around Kids Products. Users are able to bu
 * Adequate and appropriate seeds to demonstrate the feature
 * CRUD feature
    * Logged in users can give a review and rating for product
-   * Need to show average rating for product on product show page
    * user can delete their review
 ## 6. Search  (12/20/2018, 1 day)
 * Adequate styling
