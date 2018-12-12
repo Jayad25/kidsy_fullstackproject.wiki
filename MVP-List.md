@@ -28,7 +28,7 @@ Kidsy is a clone of Etsy that centers around Kids Products. Users are able to bu
 * Adequate and appropriate seeds to demonstrate the feature
 * CRUD feature
    * Logged in users can give a review and rating for product
-   * user can delete their review
+   * Logged in user can delete their review
 ## 6. Search  (12/20/2018, 1 day)
 * Adequate styling
 * Smooth, bug-free navigation
