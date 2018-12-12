@@ -24,7 +24,6 @@
  * `DELETE /api/products/:product_id/reviews/:id` -delete review
 
 ### `cart`
-* `GET /api/users/:user_id/carts` -return all carts for user
 * `GET /api/users/:user_id/carts/:id` -return cart for user
 
 ### `cart_items`
