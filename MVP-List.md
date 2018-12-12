@@ -7,29 +7,33 @@ Kidsy is a clone of Etsy that centers around Kids Products. Users are able to bu
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (place order & write a review)
 ## 3. Products (12/16/2018, 3 days)
-* Logged in users can create products
-* Users can view a list of all products
-* Logged in users can edit their products
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* CRUD feature
+   * Logged in users can create products
+    * Users can view a list of all products
+    * Logged in users can edit their products
 ## 4. Shopping cart (12/17/2018, 1 day)
-* Logged in users can access their cart
-* Logged in users can place a order
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* CRUD feature
+    * Logged in users can access their cart
+    * Logged in users can place a order
 ## 5. Reviews (12/19/2018, 2 days)
-* Logged in users can give a review and rating for product
-* Need to show average rating for product on product show page
-* Users have a public profile of their own chirps
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* CRUD feature
+   * Logged in users can give a review and rating for product
+   * Need to show average rating for product on product show page
+   * user can delete their review
 ## 6. Search  (12/20/2018, 1 day)
-* Users can search for products
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* CRUD feature
+     * Users can search for products
 ## 7. Production README (12/21/2018, 0.5 days)
  * Production README for the project
