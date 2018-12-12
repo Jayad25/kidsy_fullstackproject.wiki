@@ -43,17 +43,29 @@ column name     | data type | details
 * `product_id` references `products`
 * `author_id` references `users`
 
-
 ## `cart`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`|integer|not null,primary key
 `user_id`|integer|not null, foreign key
+`created_at`	|datetime|	not null
+`updated_at`	|datetime	|not null
+* index on `user_id`
+* `user_id` references `users`
+
+
+## `cart_items`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`|integer|not null,primary key
+`cart_id`|integer|not null, foreign key
 `product_id`|integer|not null, foreign key
 `quantity`|integer|not null
 `created_at`	|datetime|	not null
 `updated_at`	|datetime	|not null
 
-* index on [`user_id`, `product_id`], unique: true
+* index on [`cart_id`, `product_id`], unique: true
 * `product_id` references `products`
-* `user_id` references `users`
+* `cart_id` references `cart`
+
+
