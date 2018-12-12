@@ -24,6 +24,10 @@
  * `DELETE /api/products/:product_id/reviews/:id` -delete review
 
 ### `cart`
-* `GET /api/users/carts/:id` -return cart for user
-* `POST /api/users/cart` -create cart for user with product_id and user_id
-* `PATCH /api/users/cart/:id` -update cart items for user 
+* `GET /api/users/:user_id/carts` -return all carts for user
+* `GET /api/users/:user_id/carts/:id` -return cart for user
+
+### `cart_items`
+* `POST /api/carts/:cart_id/cart_items` -create cart_item for cart with product_id and cart_id
+* `PATCH /api/carts/:cart_id/cart_items/:id` -update cart items for cart
+* `GET /api/carts/:cart_id/cart_items` -return all cart items for cart
